@@ -1,0 +1,19 @@
+.gitignore
+  s_7b150a55d2a65f::t_819b6818c92127 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "c6b021f6a0cba44ab90c642b276b83ce491eee24",
+  "prompts": {},
+  "sessions": {
+    "s_7b150a55d2a65f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "39a03dff-2ea5-4e32-a857-3d147d539f2d",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Umang Kumar <umang.kumar@meesho.com>"
+    }
+  }
+}
